@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=ObjectiveDisplay
+comment1.params=
+comment1.target=ObjectiveDisplay()
+comment2.params=collected\ total
+comment2.target=void\ updateObjective(int,\ int)
+comment3.params=
+comment3.target=boolean\ isComplete()
+numComments=4
